@@ -1,0 +1,82 @@
+{
+  "title": "Project Name — 2D and 3D Asset Examples",
+  "game": "project-slug",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "PROJECT NAME · ENGINE / ART PIPELINE",
+      "title_left": "2D",
+      "title_right": "3D",
+      "subtitle": "How studio 2D art, 3D meshes, PBR textures, UI, and gameplay feed each other",
+      "crest": "extracted_previews/game_icon.png",
+      "meta_lines": [
+        "1,240 studio-provenance sample files",
+        "24 decoded 3D meshes · 18 textures · 4 gameplay captures"
+      ],
+      "top_image": "extracted_previews/hero_gameplay.png",
+      "bottom_image": "extracted_previews/hero_sculpt.png"
+    },
+    {
+      "type": "overview",
+      "eyebrow": "THREE WAYS 2D AND 3D MEET",
+      "title": "ONE ENGINE, THREE PIPELINES",
+      "cards": [
+        {
+          "num": "01",
+          "heading": "MESH TO GAME ACTOR",
+          "body": "High-poly studio 3D meshes and wireframes become rigged characters, variants, and animated combat actors.",
+          "stat": "9 character meshes · 177,272 tris"
+        },
+        {
+          "num": "02",
+          "heading": "TEXTURE TO WORLD",
+          "body": "Tileable PBR diffuse, packed RMO masks, and terrain brushes feed master shaders and custom props.",
+          "stat": "34 custom props · 95 shaders"
+        },
+        {
+          "num": "03",
+          "heading": "ASSET TO INTERFACE",
+          "body": "Transparent 2D UI masks, iconography, and combat tables connect 3D builds to live HUD and menus.",
+          "stat": "120 UI assets · 4 gameplay captures"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "SECTION 1 · 3D MESHES + CHARACTERS",
+      "title": "CHARACTERS\n& CREATURES",
+      "subtitle": "Studio character geometry traced from clay sculpts and wireframes to live combat.",
+      "image": "extracted_previews/hero_turnaround.png",
+      "fit": "contain"
+    },
+    {
+      "type": "pipeline",
+      "eyebrow": "MESH TO IN-GAME · HERO",
+      "title": "HERO CHARACTER",
+      "panels": [
+        {
+          "image": "extracted_previews/hero_clay.png",
+          "label": "3D SCULPT",
+          "caption": "Studio geometry (12,400 verts · 24,100 tris)"
+        },
+        {
+          "image": "extracted_previews/hero_wire.png",
+          "label": "TOPOLOGY",
+          "caption": "Triangle mesh wireframe overlay"
+        },
+        {
+          "image": "extracted_previews/hero_textured.png",
+          "label": "IN ENGINE",
+          "caption": "Shaded character inside the game engine"
+        },
+        {
+          "image": "extracted_previews/hero_gameplay.png",
+          "label": "LIVE COMBAT",
+          "caption": "Lit isometric combat frame with HUD",
+          "fit": "contain"
+        }
+      ],
+      "footer": "Content/Meshes/Hero · Blueprints/Characters · 100% studio provenance"
+    }
+  ]
+}
